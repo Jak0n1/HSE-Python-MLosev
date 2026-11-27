@@ -6,4 +6,4 @@
 - [`Код`](dz8_scapy/Losev_Matvey_DZ8_scapy_xss.py)
 - [`Дамп`](dz8_scapy/Losev_Matvey_DZ8_traffic.pcap)
 ## Домашнее задание 9
-- [`Код к заданию`] (dz9_allcode_LosevMP.py)
+- [`Код к заданию`](dz9_allcode_LosevMP.py)
