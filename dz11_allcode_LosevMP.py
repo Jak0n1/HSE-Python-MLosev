@@ -10,6 +10,8 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 import seaborn as sns
+from openpyxl.chart import BarChart, Reference
+from openpyxl.chart.label import DataLabelList
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
 
@@ -131,7 +133,41 @@ def plot_top(events, domains, path):
     plt.close(fig)
 
 
-def write_workbook(path, windows, dns, summary):
+def add_ranking(sheet, counts, title, row, color):
+    top = counts.nlargest(10)
+    sheet.cell(row, 1, title)
+    sheet.cell(row, 2, "Количество")
+    if top.empty:
+        sheet.cell(row + 1, 1, "Совпадений нет")
+        return
+    for offset, (label, count) in enumerate(top.items(), start=1):
+        sheet.cell(row + offset, 1, label)
+        sheet.cell(row + offset, 2, int(count))
+
+    chart = BarChart()
+    chart.type = "bar"
+    chart.title = f"{title} ({len(top)})"
+    chart.legend = None
+    chart.width = 21
+    chart.height = 9
+    first, last = row + 1, row + len(top)
+    values = Reference(sheet, min_col=2, min_row=row, max_row=last)
+    chart.add_data(values, titles_from_data=True)
+    chart.set_categories(Reference(sheet, min_col=1, min_row=first,
+                                   max_row=last))
+    chart.y_axis.scaling.orientation = "maxMin"
+    chart.series[0].graphicalProperties.solidFill = color
+    chart.dLbls = DataLabelList()
+    chart.dLbls.showSerName = False
+    chart.dLbls.showLegendKey = False
+    chart.dLbls.showCatName = False
+    chart.y_axis.delete = False
+    chart.y_axis.tickLblPos = "low"
+    chart.dLbls.showVal = True
+    sheet.add_chart(chart, f"D{row}")
+
+
+def write_workbook(path, windows, dns, summary, event_counts, domain_counts):
     sheets = {"Сводка": summary, "DNS": dns, "Windows": windows}
     header = PatternFill("solid", fgColor="234659")
     highlight = PatternFill("solid", fgColor="FFF1CF")
@@ -153,6 +189,10 @@ def write_workbook(path, windows, dns, summary):
                     if result != "Без срабатывания":
                         for cell in sheet[number]:
                             cell.fill = highlight
+        overview = writer.sheets["Сводка"]
+        overview.column_dimensions["A"].width = 54
+        add_ranking(overview, event_counts, "События Windows", 9, "357390")
+        add_ranking(overview, domain_counts, "Домены DNS", 29, "32745D")
 
 
 def main():
@@ -241,7 +281,7 @@ def main():
         ("DNS", "Уникальных доменов со срабатыванием", flagged.nunique()),
     ], columns=["Источник", "Показатель", "Количество"])
     write_workbook(args.file.with_suffix(".xlsx"), windows_table,
-                   dns_table, summary)
+                   dns_table, summary, event_counts, domain_counts)
 
 
 if __name__ == "__main__":
