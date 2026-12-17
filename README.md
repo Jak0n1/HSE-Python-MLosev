@@ -17,3 +17,7 @@
 - [`Код`](dz12/analyze.py)
 - [`Результаты выполнения 1`](dz12/results)
 - [`Результаты выполнения 2`](dz12/drugoy_dump)
+## Итоговое домашнее задание
+- [`Базовое`](Final_exercise/basic)
+- [`Усложененное`](Final_exercise/advanced)
+- [`Редмишечка`](Final_exercise/README.md)
