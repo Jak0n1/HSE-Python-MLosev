@@ -1,2 +1,0 @@
-pyshark==0.6
-volatility3==2.28.2
