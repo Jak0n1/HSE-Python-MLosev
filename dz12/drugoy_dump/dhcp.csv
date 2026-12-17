@@ -1,0 +1,1 @@
+frame,elapsed_ms,src_ip,dst_ip,src_port,dst_port,message,xid,client_mac,requested_or_assigned_ip,server_id,mask,lease_seconds
