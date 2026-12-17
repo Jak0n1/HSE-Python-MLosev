@@ -1,0 +1,6798 @@
+{
+  "mode": "advanced",
+  "summary": {
+    "status": "ok",
+    "traffic_ips": 275,
+    "matched_ips": 4,
+    "threats": 275,
+    "by_level": {
+      "низкий": 148,
+      "средний": 120,
+      "высокий": 7,
+      "критический": 0
+    }
+  },
+  "suricata": {
+    "logs": [
+      {
+        "file": "first-org-conf-2015.json",
+        "status": "ok",
+        "accepted": 7750,
+        "ignored": 25,
+        "invalid": 0,
+        "alerts": 7750,
+        "dns_queries": 0,
+        "without_timezone": 0,
+        "ips": 156,
+        "signatures": 136
+      },
+      {
+        "file": "honeypot-2018.json",
+        "status": "ok",
+        "accepted": 257,
+        "ignored": 28,
+        "invalid": 0,
+        "alerts": 254,
+        "dns_queries": 3,
+        "without_timezone": 257,
+        "ips": 119,
+        "signatures": 44
+      }
+    ],
+    "accepted": 8007,
+    "alerts": 8004,
+    "dns_queries": 3,
+    "ignored": 53,
+    "invalid": 0
+  },
+  "virustotal": {
+    "mode": "snapshot",
+    "reports_used": 4,
+    "unchecked_ips": 271
+  },
+  "settings": {
+    "window_seconds": 60,
+    "dns_threshold": 6,
+    "risk_thresholds": {
+      "средний": 25,
+      "высокий": 50,
+      "критический": 75
+    }
+  },
+  "findings": [
+    {
+      "ip": "192.168.0.54",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1516,
+      "min_severity": 1,
+      "unique_signatures": 17,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 20,
+        "diversity": 10,
+        "virustotal": 0
+      },
+      "risk_score": 60,
+      "risk_level": "высокий",
+      "actions": [
+        "log",
+        "console",
+        "telegram_simulated"
+      ]
+    },
+    {
+      "ip": "54.235.163.229",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1335,
+      "min_severity": 1,
+      "unique_signatures": 60,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": 0,
+      "points": {
+        "severity": 30,
+        "frequency": 20,
+        "diversity": 10,
+        "virustotal": 0
+      },
+      "risk_score": 60,
+      "risk_level": "высокий",
+      "actions": [
+        "log",
+        "console",
+        "telegram_simulated"
+      ]
+    },
+    {
+      "ip": "66.135.38.206",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 267,
+      "min_severity": 1,
+      "unique_signatures": 8,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": 0,
+      "points": {
+        "severity": 30,
+        "frequency": 18,
+        "diversity": 8,
+        "virustotal": 0
+      },
+      "risk_score": 56,
+      "risk_level": "высокий",
+      "actions": [
+        "log",
+        "console",
+        "telegram_simulated"
+      ]
+    },
+    {
+      "ip": "192.168.0.53",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 136,
+      "min_severity": 1,
+      "unique_signatures": 11,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 16,
+        "diversity": 10,
+        "virustotal": 0
+      },
+      "risk_score": 56,
+      "risk_level": "высокий",
+      "actions": [
+        "log",
+        "console",
+        "telegram_simulated"
+      ]
+    },
+    {
+      "ip": "146.52.78.242",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2230,
+      "min_severity": 1,
+      "unique_signatures": 5,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 20,
+        "diversity": 5,
+        "virustotal": 0
+      },
+      "risk_score": 55,
+      "risk_level": "высокий",
+      "actions": [
+        "log",
+        "console",
+        "telegram_simulated"
+      ]
+    },
+    {
+      "ip": "60.250.33.201",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 160,
+      "min_severity": 1,
+      "unique_signatures": 9,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 16,
+        "diversity": 9,
+        "virustotal": 0
+      },
+      "risk_score": 55,
+      "risk_level": "высокий",
+      "actions": [
+        "log",
+        "console",
+        "telegram_simulated"
+      ]
+    },
+    {
+      "ip": "67.207.202.9",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 496,
+      "min_severity": 1,
+      "unique_signatures": 6,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 18,
+        "diversity": 6,
+        "virustotal": 0
+      },
+      "risk_score": 54,
+      "risk_level": "высокий",
+      "actions": [
+        "log",
+        "console",
+        "telegram_simulated"
+      ]
+    },
+    {
+      "ip": "192.168.0.2",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 160,
+      "min_severity": 1,
+      "unique_signatures": 3,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 16,
+        "diversity": 3,
+        "virustotal": 0
+      },
+      "risk_score": 49,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "45.63.7.209",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 9,
+      "min_severity": 1,
+      "unique_signatures": 9,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 8,
+        "diversity": 9,
+        "virustotal": 0
+      },
+      "risk_score": 47,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "192.168.0.51",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 204,
+      "min_severity": 2,
+      "unique_signatures": 9,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 16,
+        "diversity": 9,
+        "virustotal": 0
+      },
+      "risk_score": 45,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.165.84",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 64,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 14,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 45,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.165.212",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 58,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.165.8",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 58,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.138",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 58,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.162.115",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 56,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.165.138",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 54,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.9",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 50,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.165.9",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 47,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.139",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 47,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.10",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 46,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.165.83",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 43,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.140",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 42,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.137",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 40,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.165.211",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 39,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.141",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 38,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.11",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 36,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.162.76",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 35,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.165.11",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 33,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 12,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 43,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "195.12.232.145",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 16,
+      "min_severity": 1,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 10,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 42,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.12",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 29,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 10,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 41,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.165.10",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 21,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 10,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 41,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "46.28.206.148",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 4,
+      "min_severity": 1,
+      "unique_signatures": 4,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 4,
+        "virustotal": 0
+      },
+      "risk_score": 40,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "8.42.77.171",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 52,
+      "min_severity": 2,
+      "unique_signatures": 7,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": 0,
+      "points": {
+        "severity": 20,
+        "frequency": 12,
+        "diversity": 7,
+        "virustotal": 0
+      },
+      "risk_score": 39,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "91.217.90.49",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 12,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 8,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 39,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "95.213.143.180",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 11,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 8,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 39,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "217.195.49.146",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 7,
+      "min_severity": 1,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 38,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "103.10.197.187",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 5,
+      "min_severity": 1,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 38,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "80.239.237.10",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 5,
+      "min_severity": 1,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 38,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "217.172.189.243",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 4,
+      "min_severity": 1,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 38,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "54.230.98.75",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 4,
+      "min_severity": 1,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 38,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "8.36.120.225",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 7,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 37,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.61",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 6,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 37,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "108.160.166.189",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 5,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 37,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "217.195.49.103",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 4,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 6,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 37,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "216.58.209.98",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 3,
+      "min_severity": 1,
+      "unique_signatures": 3,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 3,
+        "virustotal": 0
+      },
+      "risk_score": 37,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "92.222.174.249",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 3,
+      "min_severity": 1,
+      "unique_signatures": 3,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 3,
+        "virustotal": 0
+      },
+      "risk_score": 37,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "217.172.189.244",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 1,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 36,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "54.230.99.39",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 1,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 36,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "54.230.99.50",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 1,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 36,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "2.22.240.210",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 3,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 35,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "69.16.175.10",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 3,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 35,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "118.98.104.21",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 35,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "222.66.95.253",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 35,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "8.36.113.133",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 35,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "80.239.217.19",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 35,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "80.239.250.218",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 35,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "104.130.247.52",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "104.246.96.148",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "115.238.246.179",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "173.194.71.157",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "191.232.80.55",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "195.12.232.163",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "195.12.232.171",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "2.23.152.27",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "209.59.156.160",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "213.155.151.142",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "213.155.151.143",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "213.155.151.144",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "213.155.151.145",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "216.172.46.42",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "216.47.227.188",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "54.208.23.129",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "61.160.211.123",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "68.164.182.11",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "80.239.237.11",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "85.114.141.217",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 1,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 30,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 33,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "37.49.231.178",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 6,
+      "min_severity": 2,
+      "unique_signatures": 3,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": 0,
+      "points": {
+        "severity": 20,
+        "frequency": 6,
+        "diversity": 3,
+        "virustotal": 0
+      },
+      "risk_score": 29,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.53.91.55",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 6,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 28,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "92.63.194.33",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 6,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 28,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "194.28.115.243",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 4,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 6,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 27,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.244.25.145",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.53.91.29",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.53.91.65",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "31.192.108.68",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "37.49.231.72",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "43.227.231.129",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "45.62.211.169",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "5.188.206.22",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "59.47.71.13",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "61.176.222.167",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "78.128.112.98",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "80.211.246.121",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "92.53.90.179",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "92.53.90.212",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "92.63.194.18",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "92.63.194.28",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "92.63.194.38",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "92.63.194.43",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "188.165.22.205",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "95.195.199.155",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "95.199.31.163",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 26,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.176.27.246",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.176.27.6",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.176.27.62",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "194.28.115.245",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 3,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "109.248.9.13",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "120.52.152.16",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.12",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.18",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.22",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.29",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.35",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.37",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.50",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.73",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.77",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "176.119.4.9",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.176.27.102",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.176.27.2",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.176.27.50",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.176.27.58",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.211.245.168",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.253.157.100",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "185.255.31.6",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "190.61.31.105",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "88.214.26.54",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "92.53.76.213",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 2,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 25,
+      "risk_level": "средний",
+      "actions": [
+        "log",
+        "console_summary"
+      ]
+    },
+    {
+      "ip": "1.169.38.217",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "103.94.2.20",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "107.175.128.157",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "109.248.9.14",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "112.140.186.244",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "113.10.171.28",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "116.112.214.134",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "119.180.27.2",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "119.57.173.243",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "120.192.150.234",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "122.10.90.9",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "122.60.171.48",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "123.161.205.21",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "162.216.19.183",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "162.253.66.50",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "172.93.97.106",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "176.119.4.11",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "176.119.4.26",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "176.119.4.28",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "176.119.4.39",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "176.119.4.49",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "176.119.4.51",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "183.62.210.228",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "184.105.139.67",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.176.27.14",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.176.27.26",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.176.27.30",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.176.27.34",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.176.27.38",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.176.27.98",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.211.245.157",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.244.25.105",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.244.25.167",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.244.25.216",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.253.157.102",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "185.255.31.78",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "187.188.85.53",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "198.108.67.100",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "198.108.67.51",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "198.108.67.78",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "198.108.67.90",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "198.108.67.99",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "199.231.226.166",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "205.209.158.36",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "205.209.162.131",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "212.118.117.245",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "213.14.156.109",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "221.229.166.37",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "222.186.56.46",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "31.163.158.140",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "37.49.228.121",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "37.49.231.125",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "46.100.43.82",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "5.101.40.81",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "5.141.67.237",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "5.42.250.179",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "58.215.57.185",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "58.218.213.6",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "58.48.32.199",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "61.219.11.151",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "66.240.236.119",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "69.197.148.87",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "69.197.148.92",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "69.64.32.119",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "71.6.165.200",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "71.6.167.142",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "71.6.199.23",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "71.6.232.4",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "80.211.172.233",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "80.82.77.33",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "82.165.177.154",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "82.202.197.192",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "82.202.209.155",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "83.170.87.175",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "88.202.190.148",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "88.202.190.157",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "89.21.95.216",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "89.248.167.131",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "89.248.168.51",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "91.245.36.26",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "93.174.93.218",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 2,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 20,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 23,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "8.8.8.8",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 26,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 10,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 21,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "61.240.144.67",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 11,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 8,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 19,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "61.240.144.64",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 9,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 8,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 19,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "184.72.227.197",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 8,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 8,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 19,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "192.168.0.1",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 8,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 8,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 19,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "64.233.165.109",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 6,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 18,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "91.190.216.26",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 6,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 18,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "63.245.215.95",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 4,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 18,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "91.190.216.17",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 4,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 18,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "91.190.216.23",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 4,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 6,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 18,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "61.240.144.66",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 4,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 6,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 17,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "65.94.230.115",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 3,
+      "min_severity": 3,
+      "unique_signatures": 3,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 3,
+        "virustotal": 0
+      },
+      "risk_score": 17,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "108.175.144.81",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "108.88.109.67",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "111.221.77.165",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "142.161.35.103",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "149.13.32.15",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "157.55.235.158",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "189.41.141.241",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "198.41.190.38",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "203.116.140.27",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "212.227.111.53",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "212.8.163.76",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "216.58.209.99",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "222.186.21.70",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "63.245.217.160",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "63.245.217.162",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "91.190.216.25",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 2,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 2,
+        "virustotal": 0
+      },
+      "risk_score": 16,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "104.220.36.102",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "110.45.195.245",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "119.93.152.148",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "149.129.49.153",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "173.17.4.132",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "200.82.17.223",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "209.33.183.202",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "213.193.35.78",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "223.19.175.221",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "24.103.188.10",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "24.53.66.211",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "24.61.163.17",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "41.210.60.57",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "41.218.91.47",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "50.250.249.53",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "64.79.50.35",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "66.239.59.104",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "68.171.18.39",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "72.8.222.7",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "76.180.192.100",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "83.166.215.94",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "84.29.211.44",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "85.195.90.199",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "98.100.15.218",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 2,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 4,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 15,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "12.69.213.253",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "138.68.3.71",
+      "sources": [
+        "honeypot-2018.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 3,
+      "dns_peak": 3,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "141.212.121.184",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "149.129.182.10",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "195.12.232.186",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "197.234.68.49",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "198.0.21.204",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "31.37.68.185",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "37.59.31.55",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "61.240.144.65",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "72.173.204.158",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "78.39.133.2",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "86.203.14.39",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "93.158.203.160",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    },
+    {
+      "ip": "96.35.80.231",
+      "sources": [
+        "first-org-conf-2015.json"
+      ],
+      "alerts": 1,
+      "min_severity": 3,
+      "unique_signatures": 1,
+      "dns_total": 0,
+      "dns_peak": 0,
+      "dns_burst": false,
+      "vt_malicious": null,
+      "points": {
+        "severity": 10,
+        "frequency": 2,
+        "diversity": 1,
+        "virustotal": 0
+      },
+      "risk_score": 13,
+      "risk_level": "низкий",
+      "actions": [
+        "log"
+      ]
+    }
+  ]
+}

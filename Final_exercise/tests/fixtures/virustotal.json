@@ -1,0 +1,116 @@
+[
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "192.0.2.10",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 7
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "198.51.100.20",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 6
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "203.0.113.21",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 4
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "192.0.2.30",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 1
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "198.51.100.31",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "203.0.113.40",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "192.0.2.41",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "198.51.100.42",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 2
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "203.0.113.50",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "type": "ip_address",
+      "id": "31.139.65.245",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0,
+          "harmless": 5,
+          "suspicious": 0,
+          "timeout": 0,
+          "undetected": 0
+        }
+      }
+    }
+  }
+]

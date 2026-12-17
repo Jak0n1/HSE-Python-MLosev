@@ -1,0 +1,53 @@
+[
+  {
+    "retrieved_at": "2026-12-17T13:53:27+00:00",
+    "data": {
+      "type": "ip_address",
+      "id": "54.235.163.229",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        },
+        "last_analysis_date": 1790334315
+      }
+    }
+  },
+  {
+    "retrieved_at": "2026-12-17T13:53:28+00:00",
+    "data": {
+      "type": "ip_address",
+      "id": "8.42.77.171",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        },
+        "last_analysis_date": 1759690337
+      }
+    }
+  },
+  {
+    "retrieved_at": "2026-12-17T13:53:28+00:00",
+    "data": {
+      "type": "ip_address",
+      "id": "66.135.38.206",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  },
+  {
+    "retrieved_at": "2026-12-17T13:53:29+00:00",
+    "data": {
+      "type": "ip_address",
+      "id": "37.49.231.178",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        },
+        "last_analysis_date": 1773607645
+      }
+    }
+  }
+]
